@@ -137,6 +137,7 @@
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3818-minimum-prefix-removal-to-make-array-strictly-increasing](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3818-minimum-prefix-removal-to-make-array-strictly-increasing) |
 | [3866-first-unique-even-element](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3866-first-unique-even-element) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -583,6 +584,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3731-find-missing-elements) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Brainteaser
 |  |
 | ------- |
@@ -605,6 +607,7 @@
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Stack
 |  |
 | ------- |
@@ -797,6 +800,7 @@
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0451-sort-characters-by-frequency) |
 | [0912-sort-an-array](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0912-sort-an-array) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Bucket Sort
 |  |
 | ------- |

@@ -155,6 +155,7 @@
 | [0219-contains-duplicate-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0349-intersection-of-two-arrays) |
@@ -237,6 +238,7 @@
 | [0204-count-primes](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0326-power-of-three) |
@@ -705,6 +707,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0198-house-robber) |
+| [0264-ugly-number-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0264-ugly-number-ii) |
 | [0392-is-subsequence](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0392-is-subsequence) |
 | [0647-palindromic-substrings](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0647-palindromic-substrings) |
 | [1137-n-th-tribonacci-number](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/1137-n-th-tribonacci-number) |
@@ -806,6 +809,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0264-ugly-number-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0451-sort-characters-by-frequency) |
 | [0912-sort-an-array](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0912-sort-an-array) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |

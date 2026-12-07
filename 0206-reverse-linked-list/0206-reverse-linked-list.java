@@ -16,15 +16,7 @@ class Solution {
             a.add(head.val);
             head = head.next;
         }
-        int i=0;
-        int j=a.size()-1;
-        while(i<j){
-            int temp = a.get(i);
-            a.set(i,a.get(j));
-            a.set(j,temp);
-            i++;
-            j--;
-        }
+        Collections.reverse(a);
         head=l;
         for(int x : a){
             head.val = x;

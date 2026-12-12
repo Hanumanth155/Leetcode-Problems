@@ -109,6 +109,7 @@
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/2210-count-hills-and-valleys-in-an-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2256-minimum-average-difference](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/2256-minimum-average-difference) |
 | [2293-min-max-game](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/2293-min-max-game) |
 | [2295-replace-elements-in-an-array](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/2300-successful-pairs-of-spells-and-potions) |
@@ -672,6 +673,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1732-find-the-highest-altitude](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/1991-find-the-middle-index-in-array) |
+| [2256-minimum-average-difference](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3364-minimum-positive-sum-subarray) |
 ## Matrix
 |  |

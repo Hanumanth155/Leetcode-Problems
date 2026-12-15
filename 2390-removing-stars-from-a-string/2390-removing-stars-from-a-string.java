@@ -1,21 +1,17 @@
 class Solution {
     public String removeStars(String s) {
-        Stack<Character> st  = new Stack<>();
-        for(int i=0;i<s.length();i++){
-            char ch = s.charAt(i);
-            if(ch=='*'){
+        Deque<Character> st = new ArrayDeque<>();
+        for(char c : s.toCharArray()){
+            if(!st.isEmpty()&&c=='*'){
                 st.pop();
             }else{
-                st.push(ch);
+                st.push(c);
             }
         }
-        if(st.isEmpty()){
-            return "";
+        StringBuilder sb = new StringBuilder();
+        for(char i : st){
+            sb.append(i);
         }
-        StringBuilder res = new StringBuilder();
-        for(char c : st){
-            res.append(c);
-        }
-        return res.toString();            
-        }
+        return sb.reverse().toString();
+    }
 }

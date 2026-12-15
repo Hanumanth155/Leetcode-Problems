@@ -1,14 +1,20 @@
 class Solution {
     public String makeGood(String s) {
-        StringBuilder sb = new StringBuilder();
+        if(s.length()==1){
+            return s;
+        }
+        Deque<Character> st = new ArrayDeque<>();
         for(char c : s.toCharArray()){
-            int n = sb.length(); 
-            if(n>0&&Math.abs(sb.charAt(n-1)-c)==32){
-                sb.deleteCharAt(n-1);
+            if(!st.isEmpty()&&Math.abs(c-st.peek())==32){
+                st.pop();
             }else{
-                sb.append(c);
+                st.push(c);
             }
         }
-        return sb.toString();
+        StringBuilder sb = new StringBuilder();
+        for(char i : st){
+            sb.append(i);
+        }
+        return sb.reverse().toString();
     }
 }

@@ -51,6 +51,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0485-max-consecutive-ones) |
+| [0503-next-greater-element-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0560-subarray-sum-equals-k) |
 | [0594-longest-harmonious-subsequence](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0594-longest-harmonious-subsequence) |
@@ -645,6 +646,7 @@
 | [0234-palindrome-linked-list](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0316-remove-duplicate-letters) |
 | [0394-decode-string](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0394-decode-string) |
+| [0503-next-greater-element-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0844-backspace-string-compare) |
@@ -798,6 +800,7 @@
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0316-remove-duplicate-letters) |
+| [0503-next-greater-element-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0739-daily-temperatures) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/1019-next-greater-node-in-linked-list) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/1081-smallest-subsequence-of-distinct-characters) |

@@ -15,7 +15,7 @@ class Solution {
                 q.offer(q.poll());
                 count++;
             }
-            if(count==s.length){
+            if(count==q.size()){
                 break;
             }
         }

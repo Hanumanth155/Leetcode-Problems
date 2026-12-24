@@ -10,15 +10,15 @@ class MyCircularQueue {
         this.size=0;
         this.cap=k;
         this.front=0;
-        this.rear=-1;
+        this.rear=0;
     }
     
     public boolean enQueue(int value) {
         if(cap==size){
             return false;
         }
-        rear = (rear+1)%cap;
-        queue[rear]=value;
+        rear = (rear)%cap;
+        queue[rear++]=value;
         size++;
         return true;
     }
@@ -43,7 +43,7 @@ class MyCircularQueue {
         if(size==0){
             return -1;
         }
-        return queue[rear];
+        return queue[rear-1];
     }
     
     public boolean isEmpty() {

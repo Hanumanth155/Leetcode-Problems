@@ -437,6 +437,7 @@
 | [0504-base-7](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0504-base-7) |
 | [0520-detect-capital](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0520-detect-capital) |
 | [0647-palindromic-substrings](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0647-palindromic-substrings) |
+| [0649-dota2-senate](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0649-dota2-senate) |
 | [0680-valid-palindrome-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0709-to-lower-case) |
 | [0763-partition-labels](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0763-partition-labels) |
@@ -636,6 +637,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0316-remove-duplicate-letters](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0316-remove-duplicate-letters) |
 | [0409-longest-palindrome](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0409-longest-palindrome) |
+| [0649-dota2-senate](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0649-dota2-senate) |
 | [0680-valid-palindrome-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0680-valid-palindrome-ii) |
 | [0763-partition-labels](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0763-partition-labels) |
 | [0881-boats-to-save-people](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0881-boats-to-save-people) |
@@ -899,6 +901,7 @@
 ## Queue
 |  |
 | ------- |
+| [0649-dota2-senate](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0649-dota2-senate) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/2073-time-needed-to-buy-tickets) |
 <!---LeetCode Topics End-->

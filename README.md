@@ -150,6 +150,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3818-minimum-prefix-removal-to-make-array-strictly-increasing](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3818-minimum-prefix-removal-to-make-array-strictly-increasing) |
+| [3842-toggle-light-bulbs](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3866-first-unique-even-element) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
@@ -216,6 +217,7 @@
 | [3663-find-the-least-frequent-digit](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3663-find-the-least-frequent-digit) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3731-find-missing-elements](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3866-first-unique-even-element) |
 ## Counting
 |  |
@@ -539,6 +541,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
@@ -622,6 +625,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3731-find-missing-elements) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Brainteaser
 |  |

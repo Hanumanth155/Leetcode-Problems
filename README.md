@@ -304,6 +304,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3765-complete-prime-number](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3765-complete-prime-number) |
 | [3870-count-commas-in-range](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -497,6 +498,7 @@
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
@@ -542,6 +544,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |

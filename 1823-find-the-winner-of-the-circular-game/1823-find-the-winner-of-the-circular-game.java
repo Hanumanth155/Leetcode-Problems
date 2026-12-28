@@ -1,19 +1,9 @@
 class Solution {
     public int findTheWinner(int n, int k) {
-        Queue<Integer> q = new ArrayDeque<>();
-        int count=0;
-        for(int i=1;i<=n;i++){
-            q.offer(i);
+         int pos = 0; // 0-based survivor for n = 1
+        for (int i = 2; i <= n; i++) {
+            pos = (pos + k) % i;
         }
-        while(q.size()!=1){
-            int val = q.poll();
-            count++;
-            if(count<k){
-                q.offer(val);                
-            }else{
-                count=0;
-            }
-        }
-        return q.poll();
+        return pos + 1; 
     }
 }

@@ -21,12 +21,13 @@ class Solution {
             return 0;
         }
         q.offer(root);
+        int sum=0;
         while(!q.isEmpty()){
             int n = q.size();
-            ArrayList<Integer> row = new ArrayList<>();
+            sum=0;
             for(int i=0;i<n;i++){
                 TreeNode first = q.poll();
-                row.add(first.val);
+                sum+=first.val;
                 if(first.left!=null){
                 q.offer(first.left);
                 }
@@ -34,13 +35,7 @@ class Solution {
                 q.offer(first.right);
                 }
             }
-            ans.add(row);
         }
-        int res=0;
-        List<Integer> temp = ans.get(ans.size()-1);
-        for(int i : temp){
-            res+=i;
-        }
-        return res;
+        return sum;
     }
 }

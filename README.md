@@ -699,6 +699,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/1791-find-center-of-star-graph) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Trie
 |  |

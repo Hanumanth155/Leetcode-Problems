@@ -931,6 +931,7 @@
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0199-binary-tree-right-side-view) |
 | [0513-find-bottom-left-tree-value](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0513-find-bottom-left-tree-value) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -940,6 +941,7 @@
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0199-binary-tree-right-side-view) |
 | [0513-find-bottom-left-tree-value](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0513-find-bottom-left-tree-value) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -949,6 +951,7 @@
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0199-binary-tree-right-side-view) |
 | [0513-find-bottom-left-tree-value](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0513-find-bottom-left-tree-value) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -956,6 +959,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0199-binary-tree-right-side-view) |
 | [0513-find-bottom-left-tree-value](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0513-find-bottom-left-tree-value) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Hanumanth155/Leetcode-Problems/tree/master/0637-average-of-levels-in-binary-tree) |
